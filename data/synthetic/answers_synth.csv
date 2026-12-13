@@ -1,0 +1,45 @@
+photo_id,product,promo,cost1,cost2,size,unit,note
+syn000_Y_sale,蜂蜜檸檬愛玉凍,Y_sale,40,80,450,g,banner_l=促銷價 / banner_r=促銷價 / product=蜂蜜檸檬愛玉凍 / size=450g / unit_price=8.89元/100g / price=40
+syn001_Y_member,蜂蜜檸檬愛玉凍,Y_member,75,150,450,g,banner_l=會員價 / banner_r=會員價 / product=蜂蜜檸檬愛玉凍 / size=450g / unit_price=14.44元/100g / extra=非會員價 75元 / price=65
+syn002_Y_second,蜂蜜檸檬愛玉凍,Y_second,40,60,450,g,banner_l=限時優惠 / banner_r=限時優惠 / product=蜂蜜檸檬愛玉凍 / size=450g / unit_price=8.89元/100g / extra=第二件5折 / price=40
+syn003_Y_bogo,蜂蜜檸檬愛玉凍,Y_bogo,40,40,450,g,banner_l=買一送一 / banner_r=買一送一 / product=蜂蜜檸檬愛玉凍 / size=450g / unit_price=8.89元/100g / extra=同品項買一送一 / price=40
+syn004_Y_limit,蜂蜜檸檬愛玉凍,Y_limit,40,80,450,g,banner_l=促銷價 / banner_r=促銷價 / product=蜂蜜檸檬愛玉凍 / size=450g / unit_price=8.89元/100g / extra=每人限購2件 / price=40
+syn005_P_plain,無糖綠茶,P_plain,40,80,600,mL,product=無糖綠茶 / size=600ml / unit_price=6.67元/100ml / price=40
+syn006_P_member_black,無糖綠茶,P_member_black,75,150,600,mL,product=無糖綠茶 / size=600ml / unit_price=10.83元/100ml / extra=會員價｜非會員 75元 / price=65
+syn007_W_bundle,鮮採蘋果汁/100%,W_bundle,58,106,950,mL,banner=買多賺多 / product=鮮採蘋果汁/100% / product2=果汁/單一果汁 / spec=富士蘋果/維生素C 950ml / promo1=單瓶58元 / promo2=任二瓶106元 / avg_label=平均一件 / price=53
+syn008_W_second,鮮採蘋果汁/100%,W_second,110,176,950,mL,banner=買多賺多 / product=鮮採蘋果汁/100% / product2=果汁/單一果汁 / spec=富士蘋果/維生素C 950ml / promo1=單瓶110元 / promo2=第二件6折 / avg_label=平均一件 / price=88
+syn009_W_bogo,鮮採蘋果汁/100%,W_bogo,66,66,950,mL,banner=買一送一 / product=鮮採蘋果汁/100% / product2=果汁/單一果汁 / spec=富士蘋果/維生素C 950ml / promo1=單瓶66元 / promo2=買一送一 / avg_label=平均一件 / price=33
+syn010_W_threshold,鮮採蘋果汁/100%,W_threshold,55,110,950,mL,banner=買多賺多 / product=鮮採蘋果汁/100% / product2=果汁/單一果汁 / spec=富士蘋果/維生素C 950ml / promo1=單瓶55元 / promo2=任三瓶9折 / avg_label=三瓶平均 / price=50
+syn011_Y_sale,黑糖珍珠鮮奶茶,Y_sale,132,264,330,mL,banner_l=促銷價 / banner_r=促銷價 / product=黑糖珍珠鮮奶茶 / size=330ml / unit_price=40.00元/100ml / price=132
+syn012_Y_member,黑糖珍珠鮮奶茶,Y_member,138,276,330,mL,banner_l=會員價 / banner_r=會員價 / product=黑糖珍珠鮮奶茶 / size=330ml / unit_price=35.76元/100ml / extra=非會員價 138元 / price=118
+syn013_Y_second,黑糖珍珠鮮奶茶,Y_second,132,225,330,mL,banner_l=限時優惠 / banner_r=限時優惠 / product=黑糖珍珠鮮奶茶 / size=330ml / unit_price=40.00元/100ml / extra=第二件7折 / price=132
+syn014_Y_bogo,黑糖珍珠鮮奶茶,Y_bogo,132,132,330,mL,banner_l=買一送一 / banner_r=買一送一 / product=黑糖珍珠鮮奶茶 / size=330ml / unit_price=40.00元/100ml / extra=同品項買一送一 / price=132
+syn015_Y_limit,黑糖珍珠鮮奶茶,Y_limit,132,264,330,mL,banner_l=促銷價 / banner_r=促銷價 / product=黑糖珍珠鮮奶茶 / size=330ml / unit_price=40.00元/100ml / extra=每人限購2件 / price=132
+syn016_P_plain,海鹽蘇打餅乾,P_plain,132,264,120,g,product=海鹽蘇打餅乾 / size=120g / unit_price=110.00元/100g / price=132
+syn017_P_member_black,海鹽蘇打餅乾,P_member_black,138,276,120,g,product=海鹽蘇打餅乾 / size=120g / unit_price=98.33元/100g / extra=會員價｜非會員 138元 / price=118
+syn018_W_bundle,高纖燕麥飲/無糖,W_bundle,34,64,600,mL,banner=買多賺多 / product=高纖燕麥飲/無糖 / product2=穀物/燕麥奶 / spec=燕麥/膳食纖維 600ml / promo1=單瓶34元 / promo2=任二瓶64元 / avg_label=平均一件 / price=32
+syn019_W_second,高纖燕麥飲/無糖,W_second,95,152,600,mL,banner=買多賺多 / product=高纖燕麥飲/無糖 / product2=穀物/燕麥奶 / spec=燕麥/膳食纖維 600ml / promo1=單瓶95元 / promo2=第二件6折 / avg_label=平均一件 / price=76
+syn020_W_bogo,高纖燕麥飲/無糖,W_bogo,34,34,600,mL,banner=買一送一 / product=高纖燕麥飲/無糖 / product2=穀物/燕麥奶 / spec=燕麥/膳食纖維 600ml / promo1=單瓶34元 / promo2=買一送一 / avg_label=平均一件 / price=17
+syn021_W_threshold,高纖燕麥飲/無糖,W_threshold,27,54,600,mL,banner=買多賺多 / product=高纖燕麥飲/無糖 / product2=穀物/燕麥奶 / spec=燕麥/膳食纖維 600ml / promo1=單瓶27元 / promo2=任三瓶9折 / avg_label=三瓶平均 / price=24
+syn022_Y_sale,厚切洋芋片-原味,Y_sale,61,122,130,g,banner_l=促銷價 / banner_r=促銷價 / product=厚切洋芋片-原味 / size=130g / unit_price=46.92元/100g / price=61
+syn023_Y_member,厚切洋芋片-原味,Y_member,57,114,130,g,banner_l=會員價 / banner_r=會員價 / product=厚切洋芋片-原味 / size=130g / unit_price=28.46元/100g / extra=非會員價 57元 / price=37
+syn024_Y_second,厚切洋芋片-原味,Y_second,61,92,130,g,banner_l=限時優惠 / banner_r=限時優惠 / product=厚切洋芋片-原味 / size=130g / unit_price=46.92元/100g / extra=第二件5折 / price=61
+syn025_Y_bogo,厚切洋芋片-原味,Y_bogo,61,61,130,g,banner_l=買一送一 / banner_r=買一送一 / product=厚切洋芋片-原味 / size=130g / unit_price=46.92元/100g / extra=同品項買一送一 / price=61
+syn026_Y_limit,厚切洋芋片-原味,Y_limit,61,122,130,g,banner_l=促銷價 / banner_r=促銷價 / product=厚切洋芋片-原味 / size=130g / unit_price=46.92元/100g / extra=每人限購2件 / price=61
+syn027_P_plain,冷壓椰子水,P_plain,61,122,330,mL,product=冷壓椰子水 / size=330ml / unit_price=18.48元/100ml / price=61
+syn028_P_member_black,冷壓椰子水,P_member_black,57,114,330,mL,product=冷壓椰子水 / size=330ml / unit_price=11.21元/100ml / extra=會員價｜非會員 57元 / price=37
+syn029_W_bundle,每日綜合堅果/原味,W_bundle,50,92,950,mL,banner=買多賺多 / product=每日綜合堅果/原味 / product2=堅果/綜合堅果 / spec=腰果/杏仁/核桃 950ml / promo1=單瓶50元 / promo2=任二瓶92元 / avg_label=平均一件 / price=46
+syn030_W_second,每日綜合堅果/原味,W_second,65,104,950,mL,banner=買多賺多 / product=每日綜合堅果/原味 / product2=堅果/綜合堅果 / spec=腰果/杏仁/核桃 950ml / promo1=單瓶65元 / promo2=第二件6折 / avg_label=平均一件 / price=52
+syn031_W_bogo,每日綜合堅果/原味,W_bogo,54,54,950,mL,banner=買一送一 / product=每日綜合堅果/原味 / product2=堅果/綜合堅果 / spec=腰果/杏仁/核桃 950ml / promo1=單瓶54元 / promo2=買一送一 / avg_label=平均一件 / price=27
+syn032_W_threshold,每日綜合堅果/原味,W_threshold,36,72,950,mL,banner=買多賺多 / product=每日綜合堅果/原味 / product2=堅果/綜合堅果 / spec=腰果/杏仁/核桃 950ml / promo1=單瓶36元 / promo2=任三瓶9折 / avg_label=三瓶平均 / price=32
+syn033_Y_sale,全麥吐司,Y_sale,69,138,380,g,banner_l=促銷價 / banner_r=促銷價 / product=全麥吐司 / size=380g / unit_price=18.16元/100g / price=69
+syn034_Y_member,全麥吐司,Y_member,90,180,380,g,banner_l=會員價 / banner_r=會員價 / product=全麥吐司 / size=380g / unit_price=18.42元/100g / extra=非會員價 90元 / price=70
+syn035_Y_second,全麥吐司,Y_second,69,118,380,g,banner_l=限時優惠 / banner_r=限時優惠 / product=全麥吐司 / size=380g / unit_price=18.16元/100g / extra=第二件7折 / price=69
+syn036_Y_bogo,全麥吐司,Y_bogo,69,69,380,g,banner_l=買一送一 / banner_r=買一送一 / product=全麥吐司 / size=380g / unit_price=18.16元/100g / extra=同品項買一送一 / price=69
+syn037_Y_limit,全麥吐司,Y_limit,69,138,380,g,banner_l=促銷價 / banner_r=促銷價 / product=全麥吐司 / size=380g / unit_price=18.16元/100g / extra=每人限購2件 / price=69
+syn038_P_plain,香辣牛肉風味麵,P_plain,69,138,95,g,product=香辣牛肉風味麵 / size=95g / unit_price=72.63元/100g / price=69
+syn039_P_member_black,香辣牛肉風味麵,P_member_black,90,180,95,g,product=香辣牛肉風味麵 / size=95g / unit_price=73.68元/100g / extra=會員價｜非會員 90元 / price=70
+syn040_W_bundle,濃醇鮮奶茶/大杯,W_bundle,60,116,950,mL,banner=買多賺多 / product=濃醇鮮奶茶/大杯 / product2=奶茶/鮮奶茶 / spec=錫蘭紅茶/鮮乳 950ml / promo1=單瓶60元 / promo2=任二瓶116元 / avg_label=平均一件 / price=58
+syn041_W_second,濃醇鮮奶茶/大杯,W_second,105,168,950,mL,banner=買多賺多 / product=濃醇鮮奶茶/大杯 / product2=奶茶/鮮奶茶 / spec=錫蘭紅茶/鮮乳 950ml / promo1=單瓶105元 / promo2=第二件6折 / avg_label=平均一件 / price=84
+syn042_W_bogo,濃醇鮮奶茶/大杯,W_bogo,50,50,950,mL,banner=買一送一 / product=濃醇鮮奶茶/大杯 / product2=奶茶/鮮奶茶 / spec=錫蘭紅茶/鮮乳 950ml / promo1=單瓶50元 / promo2=買一送一 / avg_label=平均一件 / price=25
+syn043_W_threshold,濃醇鮮奶茶/大杯,W_threshold,25,50,950,mL,banner=買多賺多 / product=濃醇鮮奶茶/大杯 / product2=奶茶/鮮奶茶 / spec=錫蘭紅茶/鮮乳 950ml / promo1=單瓶25元 / promo2=任三瓶9折 / avg_label=三瓶平均 / price=22

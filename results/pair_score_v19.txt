@@ -1,0 +1,145 @@
+glare | protocol | answered | correct | partial | wrong | rejected
+mild | one photo | 3/9 | 3 | 0 | 0 | 6
+mild | retake, no merge | 4/9 | 4 | 0 | 0 | 5
+mild | retake + merge | 7/9 | 4 | 3 | 0 | 2
+strong | one photo | 3/9 | 3 | 0 | 0 | 6
+strong | retake, no merge | 4/9 | 4 | 0 | 0 | 5
+strong | retake + merge | 4/9 | 4 | 0 | 0 | 5
+{
+ "mild": {
+  "merge_attempted": 5,
+  "merge_succeeded": 5,
+  "fusion": [
+   {
+    "photo": "139188_0",
+    "ok": true,
+    "inliers": 859,
+    "meanDiff": 7.635460090058304
+   },
+   {
+    "photo": "139189_0",
+    "ok": true,
+    "inliers": 989,
+    "meanDiff": 6.519324781321478
+   },
+   {
+    "photo": "139193_0",
+    "ok": true,
+    "inliers": 965,
+    "meanDiff": 5.163123336591901
+   },
+   {
+    "photo": "139194_0"
+   },
+   {
+    "photo": "139195_0",
+    "ok": true,
+    "inliers": 628,
+    "meanDiff": 7.13685771625964
+   },
+   {
+    "photo": "139197",
+    "ok": true,
+    "inliers": 1202,
+    "meanDiff": 6.704746450095971
+   }
+  ]
+ },
+ "strong": {
+  "merge_attempted": 6,
+  "merge_succeeded": 6,
+  "fusion": [
+   {
+    "photo": "139188_0",
+    "ok": true,
+    "inliers": 702,
+    "meanDiff": 23.15312194114487
+   },
+   {
+    "photo": "139189_0",
+    "ok": true,
+    "inliers": 804,
+    "meanDiff": 14.428371740818147
+   },
+   {
+    "photo": "139194_0",
+    "ok": true,
+    "inliers": 580,
+    "meanDiff": 19.115616431829213
+   },
+   {
+    "photo": "139195_0",
+    "ok": true,
+    "inliers": 168,
+    "meanDiff": 16.389286314821653
+   },
+   {
+    "photo": "139196_0",
+    "ok": true,
+    "inliers": 778,
+    "meanDiff": 14.451414490788528
+   },
+   {
+    "photo": "139197",
+    "ok": true,
+    "inliers": 578,
+    "meanDiff": 19.39463509590123
+   }
+  ]
+ },
+ "different_tags": {
+  "merge_attempted": 6,
+  "merge_refused": 6,
+  "merge_accepted": [],
+  "wrong_answers": 0,
+  "reasons": [
+   [
+    "139187_0",
+    {
+     "ok": false,
+     "reason": "inliers",
+     "inliers": 7
+    }
+   ],
+   [
+    "139189_0",
+    {
+     "ok": false,
+     "reason": "alignment",
+     "meanDiff": 56.613880338292375
+    }
+   ],
+   [
+    "139192_0",
+    {
+     "ok": false,
+     "reason": "inliers",
+     "inliers": 5
+    }
+   ],
+   [
+    "139195_0",
+    {
+     "ok": false,
+     "reason": "inliers",
+     "inliers": 12
+    }
+   ],
+   [
+    "139196_0",
+    {
+     "ok": false,
+     "reason": "matches"
+    }
+   ],
+   [
+    "139197",
+    {
+     "ok": false,
+     "reason": "inliers",
+     "inliers": 6
+    }
+   ]
+  ]
+ }
+}

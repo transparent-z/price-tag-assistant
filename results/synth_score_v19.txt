@@ -1,0 +1,29 @@
+FONT CHECK: same outcome in 14/21 (photo, condition) pairs
+  differs: clear         139195_0  real=partial   synthetic-font=correct
+  differs: blur_mild     139188_0  real=correct   synthetic-font=rejected
+  differs: blur_mild     139195_0  real=correct   synthetic-font=partial
+  differs: tilt          139188_0  real=partial   synthetic-font=correct
+  differs: tilt          139195_0  real=correct   synthetic-font=partial
+  differs: dim           139187_0  real=correct   synthetic-font=rejected
+  differs: dim           139195_0  real=correct   synthetic-font=partial
+
+SYNTHETIC TAGS (4 per promotion type)
+condition | n | correct | partial | wrong | size_wrong | rejected
+clear | 44 | 21 | 2 | 0 | 0 | 21
+glare_mild | 44 | 6 | 1 | 0 | 0 | 37
+blur_mild | 44 | 7 | 5 | 0 | 0 | 32
+
+per promotion type: correct+partial / wrong / rejected   (clear | glare_mild | blur_mild)
+  P_member_black   0/0/4   0/0/4   0/0/4
+  P_plain          4/0/0   0/0/4   4/0/0
+  W_bogo           1/0/3   0/0/4   0/0/4
+  W_bundle         4/0/0   4/0/0   4/0/0
+  W_second         4/0/0   0/0/4   2/0/2
+  W_threshold      0/0/4   0/0/4   0/0/4
+  Y_bogo           2/0/2   1/0/3   0/0/4
+  Y_limit          0/0/4   0/0/4   0/0/4
+  Y_member         0/0/4   0/0/4   0/0/4
+  Y_sale           4/0/0   1/0/3   1/0/3
+  Y_second         4/0/0   1/0/3   1/0/3
+
+WRONG ANSWERS:
