@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>價牌助手｜真實價牌版</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="pricing.js?v=20261213-19"></script>
+<script defer src="shelf-label.js?v=20261213-19"></script><script defer src="app.js?v=20261213-19"></script>
+</head>
+<body>
+<header><div class="wrap masthead"><span class="brand">價牌助手・真實價牌版</span><span class="locale">新臺幣 · 繁體中文</span></div></header>
+<main class="wrap">
+<section class="intro">
+<h1>拍價牌，算優惠</h1>
+<p>確認會員資格和購買數量，就能知道要付多少。</p>
+</section>
+<div class="layout">
+<section class="panel" aria-labelledby="scan-title">
+<h2 id="scan-title">讀取價牌</h2>
+<p>拍攝一張完整價牌。拍完會自動辨識整張照片並試算。請讓價格和優惠小字都入鏡。</p>
+<div class="actions">
+<label class="button primary" for="camera">拍攝價牌</label><input class="file" type="file" id="camera" accept="image/*" capture="environment">
+<label class="button secondary" for="upload">選擇照片</label><input class="file" type="file" id="upload" accept="image/*" multiple>
+</div>
+<img id="preview" alt="待辨識的價牌照片" hidden>
+<p id="status" role="status" aria-live="polite"></p>
+</section>
+<section class="panel" aria-labelledby="form-title">
+<h2 id="form-title">購買條件</h2>
+<form id="form">
+<div class="fields">
+<label>購買件數<input name="quantity" type="number" inputmode="numeric" min="1" max="99" step="1" value="1" required></label>
+<label>賣場會員<select name="member"><option value="no">我沒有會員</option><option value="yes">我是會員</option></select></label>
+</div>
+<p id="gift-hint" hidden>件數請填要拿去結帳的總件數（贈品也算在內）。例如買一送一拿 2 件，就填 2。</p>
+<p id="error" role="alert" hidden></p>
+
+</form>
+</section>
+<section class="panel result" id="result" aria-labelledby="result-title" hidden>
+<div class="result-head"><h2 id="result-title" tabindex="-1">試算結果</h2><button id="speak" type="button">朗讀實付</button></div>
+<p id="speech-status" role="status"></p>
+<p id="condition"></p>
+<h3 id="regular-title">原價</h3>
+<div class="metrics" id="regular-metrics">
+<div><span id="regular-total-label">原價合計</span><strong id="regular-total"></strong></div>
+<div><span id="regular-average-label">原價每件</span><strong id="regular-average"></strong></div>
+<div id="regular-unit-metric" hidden><span id="regular-unit-label"></span><strong id="regular-unit-price"></strong></div>
+</div>
+<section class="deal" id="deal" aria-labelledby="deal-title" hidden>
+<h3 id="deal-title">優惠後</h3>
+<div class="metrics">
+<div><span>優惠後合計</span><strong id="deal-total"></strong></div>
+<div><span>優惠後平均每件</span><strong id="deal-average"></strong></div>
+<div id="deal-unit-metric" hidden><span id="deal-unit-label"></span><strong id="deal-unit-price"></strong></div>
+</div>
+</section>
+<p id="compare" class="compare"></p>
+<p><a href="#form-title">調整購買件數或會員資格</a></p>
+<p class="actual"><span id="actual-label">預估實付</span><strong id="total"></strong></p>
+</section>
+</div>
+</main>
+</body>
+</html>
+
+
+
+

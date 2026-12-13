@@ -1,0 +1,12 @@
+{
+  "name": "price-tag-eval",
+  "private": true,
+  "description": "Runs the web app's OCR pipeline headless on a folder of photos and scores it",
+  "dependencies": {
+    "@tesseract.js-data/chi_tra": "^1.0.0",
+    "@tesseract.js-data/eng": "^1.0.0",
+    "playwright": "^1.47.0",
+    "tesseract.js": "6.0.1",
+    "@techstark/opencv-js": "4.10.0-release.1"
+  }
+}
